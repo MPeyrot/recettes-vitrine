@@ -2,7 +2,8 @@
 
 Un carnet de recettes pour iPhone, iPhone Duo et iPad. On décrit une envie en une phrase, l'IA écrit la recette, on la relit, et elle rejoint le carnet. En cuisine, on suit une étape à la fois, minuteurs compris.
 
-<!-- Vidéo : sur github.com, modifier ce fichier et glisser recettes.mp4 ici, à la place de cette ligne. GitHub la remplace par un lien qui s'affiche en lecteur vidéo. -->
+https://github.com/user-attachments/assets/95eee9f4-21bf-4ac5-a5e2-8f2e6ee7120e
+
 
 [![Présentation de Recettes en 24 secondes](apercu.jpg)](recettes.mp4)
 
