@@ -5,7 +5,7 @@ Un carnet de recettes pour iPhone, iPhone Duo et iPad. On décrit une envie en u
 https://github.com/user-attachments/assets/95eee9f4-21bf-4ac5-a5e2-8f2e6ee7120e
 
 
-[![Présentation de Recettes en 24 secondes](apercu.jpg)](recettes.mp4)
+
 
 ## Ce que fait l'app
 
